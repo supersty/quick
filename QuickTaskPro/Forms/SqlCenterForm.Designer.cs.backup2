@@ -1,0 +1,321 @@
+namespace QuickTaskPro.Forms
+{
+    partial class SqlCenterForm
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.splitContainer = new System.Windows.Forms.SplitContainer();
+            this.listBoxConnections = new System.Windows.Forms.ListBox();
+            this.panelConnButtons = new System.Windows.Forms.Panel();
+            this.btnDeleteConn = new System.Windows.Forms.Button();
+            this.btnEditConn = new System.Windows.Forms.Button();
+            this.btnAddConn = new System.Windows.Forms.Button();
+            this.panelSqlRight = new System.Windows.Forms.Panel();
+            this.splitContainerSql = new System.Windows.Forms.SplitContainer();
+            this.txtSql = new System.Windows.Forms.TextBox();
+            this.dataGridView = new System.Windows.Forms.DataGridView();
+            this.panelSqlTop = new System.Windows.Forms.Panel();
+            this.btnExecuteSql = new System.Windows.Forms.Button();
+            this.cmbTemplates = new System.Windows.Forms.ComboBox();
+            this.lblTemplate = new System.Windows.Forms.Label();
+            this.btnTestConn = new System.Windows.Forms.Button();
+            this.btnAddTemplate = new System.Windows.Forms.Button();
+            this.btnDeleteTemplate = new System.Windows.Forms.Button();
+            this.btnEditTemplate = new System.Windows.Forms.Button();
+            this.btnIndexOptimizer = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer)).BeginInit();
+            this.splitContainer.Panel1.SuspendLayout();
+            this.splitContainer.Panel2.SuspendLayout();
+            this.splitContainer.SuspendLayout();
+            this.panelConnButtons.SuspendLayout();
+            this.panelSqlRight.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainerSql)).BeginInit();
+            this.splitContainerSql.Panel1.SuspendLayout();
+            this.splitContainerSql.Panel2.SuspendLayout();
+            this.splitContainerSql.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView)).BeginInit();
+            this.panelSqlTop.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // splitContainer
+            // 
+            this.splitContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainer.Location = new System.Drawing.Point(0, 0);
+            this.splitContainer.Name = "splitContainer";
+            // 
+            // splitContainer.Panel1
+            // 
+            this.splitContainer.Panel1.Controls.Add(this.listBoxConnections);
+            this.splitContainer.Panel1.Controls.Add(this.panelConnButtons);
+            // 
+            // splitContainer.Panel2
+            // 
+            this.splitContainer.Panel2.Controls.Add(this.panelSqlRight);
+            this.splitContainer.Size = new System.Drawing.Size(900, 600);
+            this.splitContainer.SplitterDistance = 250;
+            this.splitContainer.TabIndex = 0;
+            // 
+            // listBoxConnections
+            // 
+            this.listBoxConnections.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.listBoxConnections.FormattingEnabled = true;
+            this.listBoxConnections.ItemHeight = 12;
+            this.listBoxConnections.Location = new System.Drawing.Point(0, 0);
+            this.listBoxConnections.Name = "listBoxConnections";
+            this.listBoxConnections.Size = new System.Drawing.Size(250, 560);
+            this.listBoxConnections.TabIndex = 0;
+            this.listBoxConnections.SelectedIndexChanged += new System.EventHandler(this.listBoxConnections_SelectedIndexChanged);
+            // 
+            // panelConnButtons
+            // 
+            this.panelConnButtons.Controls.Add(this.btnDeleteConn);
+            this.panelConnButtons.Controls.Add(this.btnEditConn);
+            this.panelConnButtons.Controls.Add(this.btnAddConn);
+            this.panelConnButtons.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panelConnButtons.Location = new System.Drawing.Point(0, 560);
+            this.panelConnButtons.Name = "panelConnButtons";
+            this.panelConnButtons.Size = new System.Drawing.Size(250, 40);
+            this.panelConnButtons.TabIndex = 1;
+            // 
+            // btnDeleteConn
+            // 
+            this.btnDeleteConn.Location = new System.Drawing.Point(170, 8);
+            this.btnDeleteConn.Name = "btnDeleteConn";
+            this.btnDeleteConn.Size = new System.Drawing.Size(75, 25);
+            this.btnDeleteConn.TabIndex = 2;
+            this.btnDeleteConn.Text = "删除";
+            this.btnDeleteConn.UseVisualStyleBackColor = true;
+            this.btnDeleteConn.Click += new System.EventHandler(this.btnDeleteConn_Click);
+            // 
+            // btnEditConn
+            // 
+            this.btnEditConn.Location = new System.Drawing.Point(88, 8);
+            this.btnEditConn.Name = "btnEditConn";
+            this.btnEditConn.Size = new System.Drawing.Size(75, 25);
+            this.btnEditConn.TabIndex = 1;
+            this.btnEditConn.Text = "编辑";
+            this.btnEditConn.UseVisualStyleBackColor = true;
+            this.btnEditConn.Click += new System.EventHandler(this.btnEditConn_Click);
+            // 
+            // btnAddConn
+            // 
+            this.btnAddConn.Location = new System.Drawing.Point(6, 8);
+            this.btnAddConn.Name = "btnAddConn";
+            this.btnAddConn.Size = new System.Drawing.Size(75, 25);
+            this.btnAddConn.TabIndex = 0;
+            this.btnAddConn.Text = "添加";
+            this.btnAddConn.UseVisualStyleBackColor = true;
+            this.btnAddConn.Click += new System.EventHandler(this.btnAddConn_Click);
+            // 
+            // panelSqlRight
+            // 
+            this.panelSqlRight.Controls.Add(this.splitContainerSql);
+            this.panelSqlRight.Controls.Add(this.panelSqlTop);
+            this.panelSqlRight.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelSqlRight.Location = new System.Drawing.Point(0, 0);
+            this.panelSqlRight.Name = "panelSqlRight";
+            this.panelSqlRight.Size = new System.Drawing.Size(646, 600);
+            this.panelSqlRight.TabIndex = 0;
+            // 
+            // splitContainerSql
+            // 
+            this.splitContainerSql.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.splitContainerSql.Location = new System.Drawing.Point(0, 70);
+            this.splitContainerSql.Name = "splitContainerSql";
+            this.splitContainerSql.Orientation = System.Windows.Forms.Orientation.Horizontal;
+            // 
+            // splitContainerSql.Panel1
+            // 
+            this.splitContainerSql.Panel1.Controls.Add(this.txtSql);
+            // 
+            // splitContainerSql.Panel2
+            // 
+            this.splitContainerSql.Panel2.Controls.Add(this.dataGridView);
+            this.splitContainerSql.Size = new System.Drawing.Size(646, 530);
+            this.splitContainerSql.SplitterDistance = 200;
+            this.splitContainerSql.TabIndex = 1;
+            // 
+            // txtSql
+            // 
+            this.txtSql.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtSql.Font = new System.Drawing.Font("Consolas", 10F);
+            this.txtSql.Location = new System.Drawing.Point(0, 0);
+            this.txtSql.Multiline = true;
+            this.txtSql.Name = "txtSql";
+            this.txtSql.ScrollBars = System.Windows.Forms.ScrollBars.Both;
+            this.txtSql.Size = new System.Drawing.Size(646, 200);
+            this.txtSql.TabIndex = 0;
+            this.txtSql.WordWrap = false;
+            // 
+            // dataGridView
+            // 
+            this.dataGridView.AllowUserToAddRows = false;
+            this.dataGridView.AllowUserToDeleteRows = false;
+            this.dataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView.Name = "dataGridView";
+            this.dataGridView.ReadOnly = true;
+            this.dataGridView.RowTemplate.Height = 23;
+            this.dataGridView.Size = new System.Drawing.Size(646, 296);
+            this.dataGridView.TabIndex = 0;
+            // 
+            // panelSqlTop
+            // 
+            this.panelSqlTop.Controls.Add(this.btnExecuteSql);
+            this.panelSqlTop.Controls.Add(this.cmbTemplates);
+            this.panelSqlTop.Controls.Add(this.lblTemplate);
+            this.panelSqlTop.Controls.Add(this.btnEditTemplate);
+            this.panelSqlTop.Controls.Add(this.btnDeleteTemplate);
+            this.panelSqlTop.Controls.Add(this.btnAddTemplate);
+            this.panelSqlTop.Controls.Add(this.btnIndexOptimizer);
+            this.panelSqlTop.Controls.Add(this.btnTestConn);
+            this.panelSqlTop.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelSqlTop.Location = new System.Drawing.Point(0, 0);
+            this.panelSqlTop.Name = "panelSqlTop";
+            this.panelSqlTop.Size = new System.Drawing.Size(646, 70);
+            this.panelSqlTop.TabIndex = 0;
+            // 
+            // btnExecuteSql
+            // 
+            this.btnExecuteSql.Location = new System.Drawing.Point(420, 8);
+            this.btnExecuteSql.Name = "btnExecuteSql";
+            this.btnExecuteSql.Size = new System.Drawing.Size(80, 25);
+            this.btnExecuteSql.TabIndex = 3;
+            this.btnExecuteSql.Text = "执行 (F5)";
+            this.btnExecuteSql.UseVisualStyleBackColor = true;
+            this.btnExecuteSql.Click += new System.EventHandler(this.btnExecuteSql_Click);
+            // 
+            // cmbTemplates
+            // 
+            this.cmbTemplates.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbTemplates.FormattingEnabled = true;
+            this.cmbTemplates.Location = new System.Drawing.Point(180, 10);
+            this.cmbTemplates.Name = "cmbTemplates";
+            this.cmbTemplates.Size = new System.Drawing.Size(230, 20);
+            this.cmbTemplates.TabIndex = 2;
+            this.cmbTemplates.SelectedIndexChanged += new System.EventHandler(this.cmbTemplates_SelectedIndexChanged);
+            // 
+            // lblTemplate
+            // 
+            this.lblTemplate.AutoSize = true;
+            this.lblTemplate.Location = new System.Drawing.Point(120, 13);
+            this.lblTemplate.Name = "lblTemplate";
+            this.lblTemplate.Size = new System.Drawing.Size(53, 12);
+            this.lblTemplate.TabIndex = 1;
+            this.lblTemplate.Text = "SQL模板:";
+            // 
+            // btnTestConn
+            // 
+            this.btnTestConn.Location = new System.Drawing.Point(10, 8);
+            this.btnTestConn.Name = "btnTestConn";
+            this.btnTestConn.Size = new System.Drawing.Size(90, 25);
+            this.btnTestConn.TabIndex = 0;
+            this.btnTestConn.Text = "测试连接";
+            this.btnTestConn.UseVisualStyleBackColor = true;
+            this.btnTestConn.Click += new System.EventHandler(this.btnTestConn_Click);
+            // 
+            // btnAddTemplate
+            // 
+            this.btnAddTemplate.Location = new System.Drawing.Point(10, 40);
+            this.btnAddTemplate.Name = "btnAddTemplate";
+            this.btnAddTemplate.Size = new System.Drawing.Size(75, 25);
+            this.btnAddTemplate.TabIndex = 4;
+            this.btnAddTemplate.Text = "添加模板";
+            this.btnAddTemplate.UseVisualStyleBackColor = true;
+            this.btnAddTemplate.Click += new System.EventHandler(this.btnAddTemplate_Click);
+            // 
+            // btnDeleteTemplate
+            // 
+            this.btnDeleteTemplate.Location = new System.Drawing.Point(210, 40);
+            this.btnDeleteTemplate.Name = "btnDeleteTemplate";
+            this.btnDeleteTemplate.Size = new System.Drawing.Size(75, 25);
+            this.btnDeleteTemplate.TabIndex = 6;
+            this.btnDeleteTemplate.Text = "删除模板";
+            this.btnDeleteTemplate.UseVisualStyleBackColor = true;
+            this.btnDeleteTemplate.Click += new System.EventHandler(this.btnDeleteTemplate_Click);
+            // 
+            // btnEditTemplate
+            // 
+            this.btnEditTemplate.Location = new System.Drawing.Point(110, 40);
+            this.btnEditTemplate.Name = "btnEditTemplate";
+            this.btnEditTemplate.Size = new System.Drawing.Size(75, 25);
+            this.btnEditTemplate.TabIndex = 5;
+            this.btnEditTemplate.Text = "编辑模板";
+            this.btnEditTemplate.UseVisualStyleBackColor = true;
+            this.btnEditTemplate.Click += new System.EventHandler(this.btnEditTemplate_Click);
+            // 
+            // btnIndexOptimizer
+            // 
+            this.btnIndexOptimizer.Location = new System.Drawing.Point(310, 40);
+            this.btnIndexOptimizer.Name = "btnIndexOptimizer";
+            this.btnIndexOptimizer.Size = new System.Drawing.Size(90, 25);
+            this.btnIndexOptimizer.TabIndex = 7;
+            this.btnIndexOptimizer.Text = "索引优化器";
+            this.btnIndexOptimizer.UseVisualStyleBackColor = true;
+            this.btnIndexOptimizer.Click += new System.EventHandler(this.btnIndexOptimizer_Click);
+            // 
+            // SqlCenterForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(900, 600);
+            this.Controls.Add(this.splitContainer);
+            this.Name = "SqlCenterForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "SQL 中心";
+            this.Load += new System.EventHandler(this.SqlCenterForm_Load);
+            this.splitContainer.Panel1.ResumeLayout(false);
+            this.splitContainer.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainer)).EndInit();
+            this.splitContainer.ResumeLayout(false);
+            this.panelConnButtons.ResumeLayout(false);
+            this.panelSqlRight.ResumeLayout(false);
+            this.splitContainerSql.Panel1.ResumeLayout(false);
+            this.splitContainerSql.Panel1.PerformLayout();
+            this.splitContainerSql.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.splitContainerSql)).EndInit();
+            this.splitContainerSql.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView)).EndInit();
+            this.panelSqlTop.ResumeLayout(false);
+            this.panelSqlTop.PerformLayout();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.SplitContainer splitContainer;
+        private System.Windows.Forms.ListBox listBoxConnections;
+        private System.Windows.Forms.Panel panelConnButtons;
+        private System.Windows.Forms.Button btnDeleteConn;
+        private System.Windows.Forms.Button btnEditConn;
+        private System.Windows.Forms.Button btnAddConn;
+        private System.Windows.Forms.Panel panelSqlRight;
+        private System.Windows.Forms.SplitContainer splitContainerSql;
+        private System.Windows.Forms.TextBox txtSql;
+        private System.Windows.Forms.DataGridView dataGridView;
+        private System.Windows.Forms.Panel panelSqlTop;
+        private System.Windows.Forms.Button btnExecuteSql;
+        private System.Windows.Forms.ComboBox cmbTemplates;
+        private System.Windows.Forms.Label lblTemplate;
+        private System.Windows.Forms.Button btnTestConn;
+        private System.Windows.Forms.Button btnAddTemplate;
+        private System.Windows.Forms.Button btnDeleteTemplate;
+        private System.Windows.Forms.Button btnEditTemplate;
+        private System.Windows.Forms.Button btnIndexOptimizer;
+    }
+}

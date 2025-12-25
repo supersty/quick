@@ -1,0 +1,14 @@
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Forms.SqlCenterForm.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Forms.SqlTemplateEditor.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Forms.SqlIndexOptimizer.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Forms.TaskEditor.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Forms.SqlManager.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.Properties.Resources.resources
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\bin\Debug\QuickTaskPro.exe.config
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\bin\Debug\QuickTaskPro.exe
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\bin\Debug\QuickTaskPro.pdb
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.exe
+C:\Users\Administrator\source\repos\快捷管理工具\QuickTaskPro\obj\Debug\QuickTaskPro.pdb
